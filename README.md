@@ -32,7 +32,6 @@ Here are some ideas to get you started:
 ## Interests
 + 3A Games
 + Open source
-+ Love new challenge
 + Cat
 + Reading
 
