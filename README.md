@@ -31,6 +31,7 @@ Here are some ideas to get you started:
 
 ## Interests
 + 3A Games
++ Assetto Corsa Rally
 + Open source
 + Cat
 + Reading
