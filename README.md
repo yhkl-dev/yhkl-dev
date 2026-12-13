@@ -11,11 +11,11 @@
 
 ### 👋 About Me
 
-- 🔧 Backend / DevOps / SRE — solving problems with code and infrastructure
-- ☁️ Multi-cloud operations experience across major domestic and international cloud platforms
-- 🏗️ Infrastructure as Code enthusiast — Terraform / Ansible all the way
-- 🐧 Hardcore Linux user, believer in automating everything
-- 🎮 3A Games | Assetto Corsa Rally | Open Source | Cats 🐱 | Reading
+- Backend / DevOps / SRE — solving problems with code and infrastructure
+- Multi-cloud operations experience across major domestic and international cloud platforms
+- Infrastructure as Code enthusiast — Terraform / Ansible all the way
+- Hardcore Linux user, believer in automating everything
+- 3A Games | Assetto Corsa Rally | Open Source | Cats | Reading
 
 ---
 
@@ -51,13 +51,6 @@
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-
----
-
-### 📫 Contact
-
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:your-email@example.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/yhkl-dev)
 
 ---
 
